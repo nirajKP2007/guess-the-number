@@ -1,11 +1,11 @@
 import java.util.Random;
 import java.util.Scanner;
 
-class GuessTheWord{
+class GuessTheNumber{
     int unip;
     int c_word;
     int numOfGuesses;
-    public GuessTheWord(){
+    public GuessTheNumber(){
         Random rand = new Random();
         c_word = rand.nextInt(0,101);
     }
@@ -35,7 +35,7 @@ class GuessTheWord{
 class Main{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        GuessTheWord player = new GuessTheWord();
+        GuessTheNumber player = new GuessTheNumber();
 
         boolean b = false;
         player.setNumberofGusses(1);
